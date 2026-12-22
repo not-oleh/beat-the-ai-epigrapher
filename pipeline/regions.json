@@ -1,0 +1,8 @@
+{
+  "_note": "Our own grouping of the 62 provinces in the Aeneas checkpoint into five board regions. Every province belongs to exactly one.",
+  "italy": {"name": "Italy & the Islands", "provinces": ["Aemilia","Apulia et Calabria","Bruttii et Lucania","Corsica","Etruria","Latium et Campania","Liguria","Picenum","Roma","Samnium","Sardinia","Sicily, Sardinia","Transpadana","Umbria","Venetia et Histria"]},
+  "west": {"name": "Spain & Gaul", "provinces": ["Alpes Cottiae","Alpes Graiae","Alpes Maritimae","Alpes Poeninae","Aquitania","Baetica","Hispania citerior","Lugdunensis","Lusitania","Narbonensis"]},
+  "north": {"name": "Britain & the Rhine", "provinces": ["Belgica","Britannia","Germania inferior","Germania superior"]},
+  "danube": {"name": "Danube & Balkans", "provinces": ["Achaia","Barbaricum","Dacia","Dalmatia","Epirus","Macedonia","Moesia inferior","Moesia superior","Noricum","Pannonia inferior","Pannonia superior","Raetia, Noricum, and Pannonia","Regnum Bospori","Thrace"]},
+  "south": {"name": "Africa & the East", "provinces": ["Aegyptus","Africa Proconsularis","Arabia","Armenia","Asia","Bithynia et Pontus","Cappadocia","Cilicia","Crete","Cyprus","Cyrenaica","Galatia","Iudaea","Lycia","Mauretania Caesariensis","Mauretania Tingitana","Mesopotamia","Numidia","Syria and Phoenicia"]}
+}

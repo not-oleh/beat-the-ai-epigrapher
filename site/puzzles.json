@@ -1,0 +1,1918 @@
+{
+ "meta": {
+  "model": "Aeneas",
+  "checkpoint": "aeneas_117149994_2.pkl",
+  "split": "Trismegistos ID ends in 3 (test set)"
+ },
+ "regions": {
+  "italy": "Italy & the Islands",
+  "west": "Spain & Gaul",
+  "north": "Britain & the Rhine",
+  "danube": "Danube & Balkans",
+  "south": "Africa & the East"
+ },
+ "puzzles": [
+  {
+   "hd": "HD027274",
+   "tm": 182133,
+   "title": "The people's favourite",
+   "kind": "Epitaph",
+   "object": "urn",
+   "material": "limestone",
+   "lines": [
+    "D M",
+    "HOMINI PAGANO",
+    "THELONICO QVENDAM",
+    "RETIARIO QVI PIETATE",
+    "POPVLI RVDE",
+    "LIBERATVS EST",
+    "XVSTVS AMICVS",
+    "ET PEPTICIVS SODALIS"
+   ],
+   "blank": {
+    "line": 5,
+    "start": 2,
+    "length": 3
+   },
+   "bank": [
+    "C",
+    "T",
+    "V",
+    "G",
+    "F",
+    "B",
+    "E",
+    "R"
+   ],
+   "region": "danube",
+   "province": "Dalmatia",
+   "findspot": [
+    "near Salonae",
+    "Solin"
+   ],
+   "date": [
+    201,
+    300
+   ],
+   "reading": "checked with photo",
+   "gloss": "To the spirits of the departed. To Thelonicus, a pagan, once a net-fighter, who was set free with the wooden sword out of the people's affection. From his friend Xustus and his companion Pepticius.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "north",
+     "west"
+    ],
+    "years": [
+     180,
+     380
+    ]
+   },
+   "aeneas": {
+    "letters": "BER",
+    "region": "italy",
+    "regionProb": 0.897,
+    "province": "Roma",
+    "provinceProb": 0.815,
+    "year": 196,
+    "curve": "2 1 1 0 0 2 2 6 4 3 3 3 3 3 2 3 2 4 4 4 28 20 18 33 29 60 49 62 60 86 100 48 53 64 46 55 26 44 23 28 16 2 1 2 1 1 0 1 0 0 1 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD036854",
+   "tm": 279813,
+   "title": "Chief of the food-tasters",
+   "kind": "Epitaph",
+   "object": "plaque",
+   "material": null,
+   "lines": [
+    "DIS MANIBVS",
+    "TI CLAVDI AVG LIB",
+    "ZOSIMI PROCVRAT",
+    "PRAEGVSTATORVM",
+    "CLAVDIA ENTOLE CONIVNX",
+    "VIRO BENE MERENTI",
+    "ET CLAVDIA EVSTACHYS FILIA",
+    "PATRI PIENTISSIMO"
+   ],
+   "blank": {
+    "line": 0,
+    "start": 7,
+    "length": 3
+   },
+   "bank": [
+    "I",
+    "V",
+    "N",
+    "R",
+    "D",
+    "M",
+    "B",
+    "A"
+   ],
+   "region": "italy",
+   "province": "Roma",
+   "findspot": [
+    "Rome",
+    "Rome"
+   ],
+   "date": [
+    96,
+    100
+   ],
+   "reading": "no image",
+   "gloss": "To the spirits of the departed. The tomb of Tiberius Claudius Zosimus, freedman of the emperor and head of the food-tasters. From Claudia Entole, his wife, to a well-deserving husband, and from Claudia Eustachys, his daughter, to a most devoted father.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "north",
+     "danube"
+    ],
+    "years": [
+     62,
+     262
+    ]
+   },
+   "aeneas": {
+    "letters": "IBV",
+    "region": "italy",
+    "regionProb": 0.941,
+    "province": "Roma",
+    "provinceProb": 0.89,
+    "year": 75,
+    "curve": "0 0 0 0 0 0 0 0 0 0 1 1 1 2 13 50 100 73 46 50 22 2 2 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD028436",
+   "tm": 223743,
+   "title": "May the earth lie light",
+   "kind": "Epitaph",
+   "object": null,
+   "material": null,
+   "lines": [
+    "D M S",
+    "M CORNELIVS FAN",
+    "NIANVS OBVLCO",
+    "NENSIS ANNO",
+    "RVM LXXII HIC",
+    "SITVS EST SIT TIBI TERRA",
+    "LEVIS"
+   ],
+   "blank": {
+    "line": 5,
+    "start": 20,
+    "length": 3
+   },
+   "bank": [
+    "E",
+    "D",
+    "R",
+    "V",
+    "H",
+    "R",
+    "B",
+    "M"
+   ],
+   "region": "west",
+   "province": "Baetica",
+   "findspot": [
+    "Corduba",
+    "Córdoba"
+   ],
+   "date": [
+    171,
+    230
+   ],
+   "reading": "no image",
+   "gloss": "Sacred to the spirits of the departed. Marcus Cornelius Fannianus, from Obulco, aged 72, lies here. May the earth rest lightly on you.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "danube",
+     "south"
+    ],
+    "years": [
+     40,
+     240
+    ]
+   },
+   "aeneas": {
+    "letters": "ERR",
+    "region": "west",
+    "regionProb": 0.945,
+    "province": "Baetica",
+    "provinceProb": 0.932,
+    "year": 188,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 5 7 8 12 10 36 33 82 80 82 100 33 35 31 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD004906",
+   "tm": 198873,
+   "title": "Businessmen abroad",
+   "kind": "Religious dedication",
+   "object": "plaque",
+   "material": "coloured marble",
+   "lines": [
+    "AVGVSTO DEO",
+    "CIVES ROMANI",
+    "QVI THINISSVT",
+    "NEGOTIANTVR",
+    "CVRATORE L FABRICIO"
+   ],
+   "blank": {
+    "line": 1,
+    "start": 1,
+    "length": 3
+   },
+   "bank": [
+    "P",
+    "V",
+    "E",
+    "R",
+    "I",
+    "C",
+    "X",
+    "T"
+   ],
+   "region": "south",
+   "province": "Africa Proconsularis",
+   "findspot": [
+    "Thinissut",
+    "near Bir-Bou-Rekba"
+   ],
+   "date": [
+    1,
+    50
+   ],
+   "reading": "provisional",
+   "gloss": "To the god Augustus. From the Roman citizens who do business at Thinissut. Lucius Fabricius was in charge.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "north",
+     "danube"
+    ],
+    "years": [
+     -75,
+     125
+    ]
+   },
+   "aeneas": {
+    "letters": "IVE",
+    "region": "north",
+    "regionProb": 0.423,
+    "province": "Germania superior",
+    "provinceProb": 0.396,
+    "year": 78,
+    "curve": "0 0 0 0 0 0 0 1 1 1 7 36 45 41 100 10 11 13 16 7 4 6 6 5 3 7 16 4 4 5 5 9 3 3 1 1 1 3 1 1 2 1 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD075918",
+   "tm": 415373,
+   "title": "The perfume seller",
+   "kind": "Epitaph",
+   "object": "plaque",
+   "material": "limestone",
+   "lines": [
+    "SEX HAPARO",
+    "NIO IVSTINO",
+    "NEGOTATO",
+    "RI SEPLASIA",
+    "RIO FRATRES",
+    "FAC CVR"
+   ],
+   "blank": {
+    "line": 4,
+    "start": 6,
+    "length": 3
+   },
+   "bank": [
+    "R",
+    "H",
+    "M",
+    "V",
+    "A",
+    "F",
+    "Q",
+    "T"
+   ],
+   "region": "north",
+   "province": "Germania inferior",
+   "findspot": [
+    "Colonia Claudia Augusta Agrippinensium",
+    "Köln"
+   ],
+   "date": [
+    101,
+    200
+   ],
+   "reading": "checked with photo",
+   "gloss": "For Sextus Haparonius Justinus, a dealer in perfumes and ointments. His brothers had this made.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "italy",
+     "west"
+    ],
+    "years": [
+     50,
+     250
+    ]
+   },
+   "aeneas": {
+    "letters": "ATR",
+    "region": "north",
+    "regionProb": 0.697,
+    "province": "Germania inferior",
+    "provinceProb": 0.544,
+    "year": 202,
+    "curve": "0 0 0 0 0 0 0 0 0 0 2 2 2 3 3 5 5 7 6 6 27 28 33 41 39 55 56 75 73 80 100 66 73 79 55 70 38 30 38 34 42 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD067153",
+   "tm": 402573,
+   "title": "A son aged seven",
+   "kind": "Epitaph",
+   "object": "upright slab",
+   "material": "white marble",
+   "lines": [
+    "D M AVR SECVNDINVS",
+    "ET AVR VALENTINA CON",
+    "VIVI FEC SIBI ET AVR",
+    "SECVNDIANVS FIL",
+    "O AN VII CRVDELES",
+    "PARENTES FACERE CVR"
+   ],
+   "blank": {
+    "line": 5,
+    "start": 1,
+    "length": 3
+   },
+   "bank": [
+    "B",
+    "A",
+    "N",
+    "H",
+    "D",
+    "R",
+    "E",
+    "O"
+   ],
+   "region": "danube",
+   "province": "Noricum",
+   "findspot": [
+    "Celeia",
+    "Celje"
+   ],
+   "date": [
+    201,
+    300
+   ],
+   "reading": "checked with photo",
+   "gloss": "To the spirits of the departed. Aurelius Secundinus and his wife Aurelia Valentina made this in their own lifetime for themselves and for Aurelius Secundianus, their son, who died aged 7. His wretched parents had it made.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "south",
+     "italy"
+    ],
+    "years": [
+     186,
+     386
+    ]
+   },
+   "aeneas": {
+    "letters": "ARE",
+    "region": "danube",
+    "regionProb": 0.958,
+    "province": "Noricum",
+    "provinceProb": 0.943,
+    "year": 235,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 2 3 9 8 25 19 23 81 96 92 100 63 67 42 45 34 41 22 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD015039",
+   "tm": 248123,
+   "title": "A doctor far from home",
+   "kind": "Epitaph",
+   "object": "plaque",
+   "material": null,
+   "lines": [
+    "D M",
+    "DIODOTO",
+    "TAVRI FIL",
+    "MEDICO",
+    "TYANENSI EX",
+    "CAPPADOCIA",
+    "CHARINVS",
+    "ALVMNVS B MERENTI FECIT"
+   ],
+   "blank": {
+    "line": 3,
+    "start": 2,
+    "length": 3
+   },
+   "bank": [
+    "I",
+    "B",
+    "R",
+    "P",
+    "E",
+    "D",
+    "C",
+    "G"
+   ],
+   "region": "italy",
+   "province": "Etruria",
+   "findspot": [
+    "near Caere",
+    "near Cerveteri"
+   ],
+   "date": [
+    201,
+    300
+   ],
+   "reading": "checked with photo",
+   "gloss": "To the spirits of the departed. For Diodotus, son of Taurus, a doctor from Tyana in Cappadocia. Charinus, his foster son, made this for him, as he well deserved.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "north",
+     "west"
+    ],
+    "years": [
+     195,
+     395
+    ]
+   },
+   "aeneas": {
+    "letters": "DIC",
+    "region": "italy",
+    "regionProb": 0.921,
+    "province": "Roma",
+    "provinceProb": 0.86,
+    "year": 135,
+    "curve": "0 0 0 0 0 0 0 0 0 0 1 1 1 1 2 7 11 26 27 42 100 100 79 79 67 75 43 39 32 30 27 3 2 3 2 2 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD033406",
+   "tm": 204213,
+   "title": "The governor's victory",
+   "kind": "Religious dedication",
+   "object": null,
+   "material": null,
+   "lines": [
+    "DIIS PATRIIS ET MAVRIS",
+    "CONSERVATORIBVS",
+    "AELIVS AELIANVS V P",
+    "PRAESES PROVINCIAE",
+    "MAVRETANIAE CAES",
+    "OB PROSTRATAM GENTEM",
+    "BAVARVM MESEGNEITISIVM",
+    "PRAEDASQVE OMNES AC FAMI",
+    "LIAS EORVM ABDVCTAS",
+    "VOTVM SOLVIT"
+   ],
+   "blank": {
+    "line": 3,
+    "start": 11,
+    "length": 3
+   },
+   "bank": [
+    "I",
+    "E",
+    "V",
+    "N",
+    "X",
+    "P",
+    "T",
+    "D"
+   ],
+   "region": "south",
+   "province": "Mauretania Caesariensis",
+   "findspot": [
+    "Zucchabar",
+    "Miliana"
+   ],
+   "date": [
+    251,
+    300
+   ],
+   "reading": "provisional",
+   "gloss": "To the ancestral gods and the Moorish gods, the protectors. Aelius Aelianus, a man of the highest equestrian rank, governor of the province of Mauretania Caesariensis, fulfilled his vow for crushing the people of the Bavares Mesegneitisii and carrying off all their plunder and their families.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "west",
+     "danube"
+    ],
+    "years": [
+     231,
+     431
+    ]
+   },
+   "aeneas": {
+    "letters": "VIN",
+    "region": "south",
+    "regionProb": 0.953,
+    "province": "Mauretania Caesariensis",
+    "provinceProb": 0.927,
+    "year": 272,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 100 11 2 2 12 1 3 0 2 1 1 25 4 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD037641",
+   "tm": 227593,
+   "title": "Honest among the honest",
+   "kind": "Epitaph",
+   "object": null,
+   "material": null,
+   "lines": [
+    "P LOLLIVS",
+    "P L PHILEMO",
+    "VIXIT PROBVS",
+    "PROBIS PROBAT",
+    "VXOR MONVM",
+    "FECIT SALVE"
+   ],
+   "blank": {
+    "line": 2,
+    "start": 1,
+    "length": 3
+   },
+   "bank": [
+    "I",
+    "X",
+    "T",
+    "R",
+    "Q",
+    "A",
+    "I",
+    "L"
+   ],
+   "region": "west",
+   "province": "Hispania citerior",
+   "findspot": [
+    "Carthago Nova",
+    "Cartagena"
+   ],
+   "date": [
+    1,
+    30
+   ],
+   "reading": "no image",
+   "gloss": "Publius Lollius Philemo, freedman of Publius, lived as an honest man among honest people. His wife Probata made this monument. Greetings.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "danube",
+     "south"
+    ],
+    "years": [
+     -79,
+     121
+    ]
+   },
+   "aeneas": {
+    "letters": "IVI",
+    "region": "italy",
+    "regionProb": 0.895,
+    "province": "Latium et Campania",
+    "provinceProb": 0.391,
+    "year": 6,
+    "curve": "5 5 5 7 6 35 31 80 84 68 100 83 75 72 37 36 9 7 6 5 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD071273",
+   "tm": 156633,
+   "title": "Double pay",
+   "kind": "Religious dedication",
+   "object": "altar",
+   "material": "sandstone",
+   "lines": [
+    "HERCVLI",
+    "MAGVSAN",
+    "SACRVM",
+    "VAL NIGRI",
+    "NVS DVPLI",
+    "ALAE TVN",
+    "GRORVM"
+   ],
+   "blank": {
+    "line": 2,
+    "start": 1,
+    "length": 3
+   },
+   "bank": [
+    "C",
+    "V",
+    "H",
+    "A",
+    "R",
+    "L",
+    "X",
+    "M"
+   ],
+   "region": "north",
+   "province": "Britannia",
+   "findspot": [
+    null,
+    "Mumrills"
+   ],
+   "date": [
+    138,
+    161
+   ],
+   "reading": "checked with photo",
+   "gloss": "Sacred to Hercules Magusanus. From Valerius Nigrinus, a soldier on double pay in the Tungrian cavalry regiment.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "south",
+     "italy"
+    ],
+    "years": [
+     81,
+     281
+    ]
+   },
+   "aeneas": {
+    "letters": "ACR",
+    "region": "north",
+    "regionProb": 0.485,
+    "province": "Germania inferior",
+    "provinceProb": 0.454,
+    "year": 177,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 3 5 7 68 84 83 91 74 88 86 100 96 96 91 54 53 65 52 48 23 22 3 2 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD033659",
+   "tm": 193063,
+   "title": "All of them, just in case",
+   "kind": "Religious dedication",
+   "object": "altar",
+   "material": "limestone",
+   "lines": [
+    "I O M ET",
+    "DIS DEABVSQ",
+    "OMNIBVS",
+    "M COCCEIVS EROS",
+    "EX VOTO FECIT"
+   ],
+   "blank": {
+    "line": 2,
+    "start": 2,
+    "length": 3
+   },
+   "bank": [
+    "O",
+    "T",
+    "I",
+    "H",
+    "B",
+    "R",
+    "N",
+    "G"
+   ],
+   "region": "danube",
+   "province": "Moesia superior",
+   "findspot": [
+    "near Ulpiana",
+    "Graçanicë / Gračanica"
+   ],
+   "date": [
+    101,
+    150
+   ],
+   "reading": "checked with photo",
+   "gloss": "To Jupiter, Best and Greatest, and to all the gods and goddesses. Marcus Cocceius Eros made this to keep a vow.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "north",
+     "italy"
+    ],
+    "years": [
+     -12,
+     188
+    ]
+   },
+   "aeneas": {
+    "letters": "NIB",
+    "region": "danube",
+    "regionProb": 0.482,
+    "province": "Moesia inferior",
+    "provinceProb": 0.452,
+    "year": 214,
+    "curve": "0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 3 3 4 17 19 18 27 17 37 38 73 66 59 76 70 67 100 75 76 51 40 38 47 20 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD004572",
+   "tm": 264853,
+   "title": "Twelve days apart",
+   "kind": "Epitaph",
+   "object": "plaque",
+   "material": null,
+   "lines": [
+    "AELIO ARISTONICO ET AELIAE POLLAE",
+    "FILIS DVLCISSIMIS PAVLVS ET ONESIMVS",
+    "PARENTES FECERVNT DEPOSITI PVER IIII NON",
+    "IVL ET PVELLA XVII KAL AVG"
+   ],
+   "blank": {
+    "line": 3,
+    "start": 9,
+    "length": 3
+   },
+   "bank": [
+    "C",
+    "Q",
+    "D",
+    "V",
+    "B",
+    "L",
+    "E",
+    "L"
+   ],
+   "region": "italy",
+   "province": "Roma",
+   "findspot": [
+    "Rome",
+    "Rome"
+   ],
+   "date": [
+    371,
+    430
+   ],
+   "reading": "checked with photo",
+   "gloss": "For Aelius Aristonicus and Aelia Polla, the sweetest of children. Their parents Paulus and Onesimus made this. The boy was laid to rest on 4 July and the girl on 16 July.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "west",
+     "danube"
+    ],
+    "years": [
+     298,
+     498
+    ]
+   },
+   "aeneas": {
+    "letters": "ELL",
+    "region": "italy",
+    "regionProb": 0.955,
+    "province": "Roma",
+    "provinceProb": 0.936,
+    "year": 201,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 2 8 9 23 86 100 93 43 43 36 34 51 21 9 5 9 6 5 15 1 1 1 3 2 1 0 0 0 1 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD028052",
+   "tm": 223573,
+   "title": "Bread, circuses and statues",
+   "kind": "Inscription of honour",
+   "object": "statue base",
+   "material": null,
+   "lines": [
+    "COLONIA PATRIC",
+    "L IVNIVS P F SER PAVLINVS PONTIF FLAMEN PERPET IIVIR C C P FLAM PROVINC",
+    "BAET EDITO OB HONOREM FLAMINATVS MVNERE GLADIATORIO ET DVABVS LVSIONIB",
+    "STATVAS QVAS OB HONORES CONIVNCTOS PROMISERAT EX HS CCCC POSVIT ET FACTIS CIRCIENS DED"
+   ],
+   "blank": {
+    "line": 2,
+    "start": 40,
+    "length": 3
+   },
+   "bank": [
+    "P",
+    "A",
+    "V",
+    "M",
+    "Q",
+    "G",
+    "L",
+    "H"
+   ],
+   "region": "west",
+   "province": "Baetica",
+   "findspot": [
+    "Corduba",
+    "Córdoba"
+   ],
+   "date": [
+    201,
+    230
+   ],
+   "reading": "checked with photo",
+   "gloss": "The colony of Corduba. Lucius Junius Paulinus, son of Publius, of the Sergian voting tribe, priest, priest for life, one of the colony's two chief magistrates and priest of the province of Baetica, put on a gladiatorial show and two days of plays in honour of his priesthood. He set up the statues he had promised in return for his combined offices, at 400,000 sesterces, gave chariot races and dedicated them.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "danube",
+     "italy"
+    ],
+    "years": [
+     154,
+     354
+    ]
+   },
+   "aeneas": {
+    "letters": "GLA",
+    "region": "west",
+    "regionProb": 0.953,
+    "province": "Baetica",
+    "provinceProb": 0.94,
+    "year": 132,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 12 18 39 100 53 86 24 66 8 21 6 9 5 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD069885",
+   "tm": 155113,
+   "title": "Crotus of the Fourth Gauls",
+   "kind": "Epitaph",
+   "object": "upright slab",
+   "material": "sandstone",
+   "lines": [
+    "DIS MANIBVS CROTO VINDICIS EM",
+    "ERITO COH IIII GALLORVM ANNORVM",
+    "XXXX MONIMENTVM FECIT FLAVIA PE",
+    "REGRINA CONIVNX PIENTISSIMA MARITO PIENTISS",
+    "IMO TITVLVM POSVIT"
+   ],
+   "blank": {
+    "line": 3,
+    "start": 10,
+    "length": 3
+   },
+   "bank": [
+    "E",
+    "I",
+    "M",
+    "V",
+    "S",
+    "N",
+    "B",
+    "P"
+   ],
+   "region": "north",
+   "province": "Britannia",
+   "findspot": [
+    null,
+    "Templeborough"
+   ],
+   "date": [
+    101,
+    116
+   ],
+   "reading": "checked with photo",
+   "gloss": "To the spirits of the departed. For Crotus, son of Vindex, veteran of the Fourth Cohort of Gauls, aged 40. Flavia Peregrina, his most devoted wife, made this monument and set up the inscription for her most devoted husband.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "south",
+     "west"
+    ],
+    "years": [
+     -72,
+     128
+    ]
+   },
+   "aeneas": {
+    "letters": "NIV",
+    "region": "south",
+    "regionProb": 0.88,
+    "province": "Mauretania Caesariensis",
+    "provinceProb": 0.82,
+    "year": 209,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 8 12 13 20 9 20 38 45 52 61 100 50 46 88 21 24 15 15 16 16 32 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD039946",
+   "tm": 206043,
+   "title": "Fifty years",
+   "kind": "Epitaph",
+   "object": "upright slab",
+   "material": null,
+   "lines": [
+    "L ARRVTIVS",
+    "OSPES VIXIT",
+    "ANNIS L OBI",
+    "TVS IN CASTEL",
+    "LO CELTIANO"
+   ],
+   "blank": {
+    "line": 3,
+    "start": 10,
+    "length": 3
+   },
+   "bank": [
+    "T",
+    "E",
+    "X",
+    "L",
+    "M",
+    "D",
+    "N",
+    "P"
+   ],
+   "region": "south",
+   "province": "Numidia",
+   "findspot": [
+    "Celtianis",
+    "Kherba"
+   ],
+   "date": [
+    101,
+    200
+   ],
+   "reading": "no image",
+   "gloss": "Lucius Arruntius Hospes lived 50 years. He died in the fortified town of Celtianum.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "north",
+     "west"
+    ],
+    "years": [
+     92,
+     292
+    ]
+   },
+   "aeneas": {
+    "letters": "TEL",
+    "region": "south",
+    "regionProb": 0.954,
+    "province": "Numidia",
+    "provinceProb": 0.91,
+    "year": 140,
+    "curve": "0 0 0 0 0 1 1 13 6 11 46 57 58 62 57 62 61 56 74 40 86 72 66 82 98 73 76 60 94 77 79 47 63 100 34 57 21 27 17 18 21 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD007882",
+   "tm": 247853,
+   "title": "Thanks from the town",
+   "kind": "Inscription of honour",
+   "object": "plaque",
+   "material": null,
+   "lines": [
+    "A ATILIO L F GLABRIONI",
+    "IIIIVIR",
+    "MVNICIPES ET INCOLAE"
+   ],
+   "blank": {
+    "line": 2,
+    "start": 4,
+    "length": 3
+   },
+   "bank": [
+    "S",
+    "P",
+    "C",
+    "M",
+    "O",
+    "X",
+    "G",
+    "I"
+   ],
+   "region": "italy",
+   "province": "Etruria",
+   "findspot": [
+    "Perusia",
+    "Perugia"
+   ],
+   "date": [
+    -30,
+    30
+   ],
+   "reading": "checked with photo",
+   "gloss": "To Aulus Atilius Glabrio, son of Lucius, one of the town's four magistrates. From its citizens and its resident outsiders.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "west",
+     "north"
+    ],
+    "years": [
+     -44,
+     156
+    ]
+   },
+   "aeneas": {
+    "letters": "CIP",
+    "region": "italy",
+    "regionProb": 0.927,
+    "province": "Etruria",
+    "provinceProb": 0.776,
+    "year": 28,
+    "curve": "1 0 0 1 1 7 8 31 39 37 86 100 56 58 45 43 19 20 13 13 17 4 3 5 2 2 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD042431",
+   "tm": 191573,
+   "title": "Seventeen years in the ranks",
+   "kind": "Epitaph",
+   "object": "plaque",
+   "material": "marble",
+   "lines": [
+    "L PLINIVS SEX F",
+    "FAB DOMO",
+    "TRVMPLIA",
+    "MIL LEG XX",
+    "ANNORVM XLV",
+    "STIPENDIORVM XVII",
+    "HIC SITVS EST",
+    "TESTAMENTO FIERI",
+    "IVSSIT",
+    "SECVNDVS",
+    "L PLINI ET P MESTRI",
+    "LIBERTVS FECIT"
+   ],
+   "blank": {
+    "line": 7,
+    "start": 3,
+    "length": 3
+   },
+   "bank": [
+    "S",
+    "Q",
+    "N",
+    "B",
+    "M",
+    "T",
+    "A",
+    "V"
+   ],
+   "region": "danube",
+   "province": "Moesia inferior",
+   "findspot": [
+    null,
+    "Červen Brjag"
+   ],
+   "date": [
+    2,
+    3
+   ],
+   "reading": "checked with photo",
+   "gloss": "Lucius Plinius, son of Sextus, of the Fabian voting tribe, from Trumplia, soldier of the Twentieth Legion, aged 45, with 17 years of service, lies here. He ordered this to be made in his will. Secundus, freedman of Lucius Plinius and Publius Mestrius, made it.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "south",
+     "north"
+    ],
+    "years": [
+     -42,
+     158
+    ]
+   },
+   "aeneas": {
+    "letters": "TAM",
+    "region": "danube",
+    "regionProb": 0.573,
+    "province": "Pannonia superior",
+    "provinceProb": 0.383,
+    "year": 43,
+    "curve": "0 0 0 0 0 0 0 0 0 0 10 13 13 53 100 47 12 6 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD024722",
+   "tm": 232553,
+   "title": "An arch for the family",
+   "kind": "Epitaph",
+   "object": "plaque",
+   "material": null,
+   "lines": [
+    "QVINTIA PROBA",
+    "SIBI ET PORCIO",
+    "RVFO ET PORCIO",
+    "RVFINO ARCVM",
+    "FECIT ET STATVAS",
+    "SVPERIMPOS HS N XL ET P"
+   ],
+   "blank": {
+    "line": 4,
+    "start": 11,
+    "length": 3
+   },
+   "bank": [
+    "O",
+    "A",
+    "D",
+    "V",
+    "I",
+    "T",
+    "S",
+    "F"
+   ],
+   "region": "west",
+   "province": "Hispania citerior",
+   "findspot": [
+    null,
+    "Jérica"
+   ],
+   "date": [
+    71,
+    130
+   ],
+   "reading": "checked with photo",
+   "gloss": "Quintia Proba built an arch for herself, Porcius Rufus and Porcius Rufinus, and set statues on top, at a cost of 40,000 sesterces. It is for their descendants too.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "south",
+     "italy"
+    ],
+    "years": [
+     27,
+     227
+    ]
+   },
+   "aeneas": {
+    "letters": "ATV",
+    "region": "west",
+    "regionProb": 0.384,
+    "province": "Hispania citerior",
+    "provinceProb": 0.262,
+    "year": 139,
+    "curve": "0 0 0 0 0 0 0 0 0 0 1 1 1 2 3 3 6 12 13 19 55 66 79 100 93 80 39 38 24 20 16 3 3 5 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD026236",
+   "tm": 209363,
+   "title": "Two men and Mercury",
+   "kind": "Religious dedication",
+   "object": "statue base",
+   "material": "limestone",
+   "lines": [
+    "MERCVRIO",
+    "NOIHVS ET NOIIVS",
+    "L VIBI VISCI MACRINI",
+    "LEG AVG V S L M"
+   ],
+   "blank": {
+    "line": 0,
+    "start": 3,
+    "length": 3
+   },
+   "bank": [
+    "X",
+    "G",
+    "R",
+    "L",
+    "C",
+    "B",
+    "V",
+    "E"
+   ],
+   "region": "north",
+   "province": "Germania inferior",
+   "findspot": [
+    "Bonna",
+    "Bonn"
+   ],
+   "date": [
+    31,
+    70
+   ],
+   "reading": "checked with photo",
+   "gloss": "To Mercury. Noihus and Noiius, of the household of Lucius Vibius Viscus Macrinus, the emperor's legate, fulfilled their vow willingly and deservedly.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "south",
+     "italy"
+    ],
+    "years": [
+     -61,
+     139
+    ]
+   },
+   "aeneas": {
+    "letters": "CVR",
+    "region": "danube",
+    "regionProb": 0.45,
+    "province": "Moesia inferior",
+    "provinceProb": 0.405,
+    "year": 164,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 6 2 5 22 20 61 100 30 28 11 13 7 2 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD059299",
+   "tm": 202623,
+   "title": "A campaign promise kept",
+   "kind": "Inscription of honour",
+   "object": "base",
+   "material": "limestone",
+   "lines": [
+    "IMP ANTONINO",
+    "AVG PIO",
+    "Q POMPEIVS QVIR",
+    "SATVRNINVS",
+    "STATVAM QVAM",
+    "PRO HONORE",
+    "AEDILITATIS PRO",
+    "MISIT POSVIT"
+   ],
+   "blank": {
+    "line": 5,
+    "start": 5,
+    "length": 3
+   },
+   "bank": [
+    "S",
+    "O",
+    "G",
+    "O",
+    "N",
+    "L",
+    "H",
+    "P"
+   ],
+   "region": "south",
+   "province": "Africa Proconsularis",
+   "findspot": [
+    "Lepcis Magna",
+    "Al Khums"
+   ],
+   "date": [
+    138,
+    161
+   ],
+   "reading": "provisional",
+   "gloss": "To the emperor Antoninus Augustus Pius. Quintus Pompeius Saturninus, of the Quirine voting tribe, set up the statue he had promised in return for the honour of being aedile.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "italy",
+     "danube"
+    ],
+    "years": [
+     85,
+     285
+    ]
+   },
+   "aeneas": {
+    "letters": "ONO",
+    "region": "south",
+    "regionProb": 0.908,
+    "province": "Numidia",
+    "provinceProb": 0.632,
+    "year": 172,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 13 44 100 75 16 28 25 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD006235",
+   "tm": 266013,
+   "title": "The sweetest father",
+   "kind": "Epitaph",
+   "object": "plaque",
+   "material": null,
+   "lines": [
+    "D M",
+    "VLPIO",
+    "EVTYCHETI",
+    "FECIT",
+    "M VLPIVS",
+    "TELESPHOR PATRI",
+    "DVLCISSIMO ET",
+    "INCOMPARABILI"
+   ],
+   "blank": {
+    "line": 6,
+    "start": 4,
+    "length": 3
+   },
+   "bank": [
+    "Q",
+    "D",
+    "P",
+    "S",
+    "F",
+    "S",
+    "I",
+    "E"
+   ],
+   "region": "italy",
+   "province": "Roma",
+   "findspot": [
+    "Rome",
+    "Rome"
+   ],
+   "date": [
+    101,
+    200
+   ],
+   "reading": "checked with photo",
+   "gloss": "To the spirits of the departed. For Ulpius Eutyches. Marcus Ulpius Telesphor made this for his sweetest and incomparable father.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "south",
+     "danube"
+    ],
+    "years": [
+     1,
+     201
+    ]
+   },
+   "aeneas": {
+    "letters": "ISS",
+    "region": "italy",
+    "regionProb": 0.931,
+    "province": "Roma",
+    "provinceProb": 0.914,
+    "year": 166,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 32 42 45 49 61 73 83 100 93 74 67 6 6 6 3 4 2 2 2 2 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD040443",
+   "tm": 197013,
+   "title": "Egyptian gods on the move",
+   "kind": "Religious dedication",
+   "object": "altar",
+   "material": "sandstone",
+   "lines": [
+    "ISIDI AVG",
+    "ET BVBASTI",
+    "G P PHILINVS",
+    "POMPONI",
+    "SEVERI",
+    "LIB V S"
+   ],
+   "blank": {
+    "line": 0,
+    "start": 1,
+    "length": 3
+   },
+   "bank": [
+    "S",
+    "R",
+    "I",
+    "M",
+    "P",
+    "X",
+    "D",
+    "Q"
+   ],
+   "region": "danube",
+   "province": "Pannonia superior",
+   "findspot": [
+    "Scarbantia",
+    "Sopron"
+   ],
+   "date": [
+    51,
+    150
+   ],
+   "reading": "checked with photo",
+   "gloss": "To Isis Augusta and to Bubastis. Gaius Pomponius Philinus, freedman of Pomponius Severus, fulfilled his vow.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "italy",
+     "west"
+    ],
+    "years": [
+     4,
+     204
+    ]
+   },
+   "aeneas": {
+    "letters": "SID",
+    "region": "danube",
+    "regionProb": 0.705,
+    "province": "Pannonia superior",
+    "provinceProb": 0.653,
+    "year": 131,
+    "curve": "0 0 0 0 0 0 0 0 0 0 25 30 31 41 47 67 77 100 83 73 83 66 68 62 56 65 52 52 45 53 60 31 26 33 23 25 15 20 15 16 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD031538",
+   "tm": 223053,
+   "title": "A promise to Apollo",
+   "kind": "Religious dedication",
+   "object": "altar",
+   "material": null,
+   "lines": [
+    "APOLLINI",
+    "AVG",
+    "VIBIA TROPHIME",
+    "VOTVM ANIMO",
+    "LIBENS SOLVIT"
+   ],
+   "blank": {
+    "line": 4,
+    "start": 2,
+    "length": 3
+   },
+   "bank": [
+    "E",
+    "B",
+    "L",
+    "G",
+    "R",
+    "H",
+    "X",
+    "N"
+   ],
+   "region": "west",
+   "province": "Baetica",
+   "findspot": [
+    "Urso",
+    "Osuna"
+   ],
+   "date": [
+    101,
+    200
+   ],
+   "reading": "no image",
+   "gloss": "To Apollo Augustus. Vibia Trophime fulfilled her vow gladly and willingly.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "italy",
+     "north"
+    ],
+    "years": [
+     34,
+     234
+    ]
+   },
+   "aeneas": {
+    "letters": "BEN",
+    "region": "west",
+    "regionProb": 0.437,
+    "province": "Lusitania",
+    "provinceProb": 0.217,
+    "year": 160,
+    "curve": "0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 2 2 5 6 6 46 63 64 76 85 100 70 94 93 78 54 9 10 9 5 3 2 2 2 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD056249",
+   "tm": 212083,
+   "title": "At her own request",
+   "kind": "Epitaph",
+   "object": "sarcophagus",
+   "material": null,
+   "lines": [
+    "SEQVENTIAE FAVSTINAE",
+    "CONIVGI SANCTISSIMAE",
+    "ET DVLCISSIMAE",
+    "QVAE VIXIT ANNOS XXXVII M IIII",
+    "SARCOPHAGVM IVSSV IPSEIVS",
+    "FL FLAVIANVS AVENTI",
+    "NVS DEC ALAE INDIANAE",
+    "CONIVGI INCOMPARABILI F C"
+   ],
+   "blank": {
+    "line": 4,
+    "start": 5,
+    "length": 3
+   },
+   "bank": [
+    "C",
+    "H",
+    "P",
+    "I",
+    "Q",
+    "G",
+    "A",
+    "L"
+   ],
+   "region": "north",
+   "province": "Germania superior",
+   "findspot": [
+    "Mogontiacum",
+    "Mainz"
+   ],
+   "date": [
+    201,
+    300
+   ],
+   "reading": "no image",
+   "gloss": "For Sequentia Faustina, the most virtuous and sweetest of wives, who lived 37 years and 4 months. Flavius Flavianus Aventinus, an officer of the Indiana cavalry regiment, had this sarcophagus made at her own request, for an incomparable wife.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "south",
+     "west"
+    ],
+    "years": [
+     164,
+     364
+    ]
+   },
+   "aeneas": {
+    "letters": "PHA",
+    "region": "north",
+    "regionProb": 0.967,
+    "province": "Germania superior",
+    "provinceProb": 0.965,
+    "year": 219,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 1 1 3 4 17 12 40 33 36 67 73 85 100 91 39 9 7 5 7 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD002379",
+   "tm": 175343,
+   "title": "A son with a long CV",
+   "kind": "Inscription of honour",
+   "object": "piece of a building",
+   "material": "coloured marble",
+   "lines": [
+    "Q REFRIO THEAGENIS",
+    "F COL THEAGENI DECVRIONI",
+    "COLONIAE CNOSIORVM HONO",
+    "RATO QVAESTVRA AEDILITA",
+    "TE IIVIRATV D D",
+    "Q REFRIVS THEAGENES",
+    "PATER"
+   ],
+   "blank": {
+    "line": 2,
+    "start": 1,
+    "length": 3
+   },
+   "bank": [
+    "F",
+    "Q",
+    "V",
+    "C",
+    "O",
+    "O",
+    "L",
+    "R"
+   ],
+   "region": "south",
+   "province": "Crete",
+   "findspot": [
+    "Cnossus",
+    "Iráklion"
+   ],
+   "date": [
+    175,
+    200
+   ],
+   "reading": "provisional",
+   "gloss": "To Quintus Refrius Theagenes, son of Theagenes, of the Colline voting tribe, town councillor of the colony of Knossos, honoured with the offices of quaestor, aedile and chief magistrate. By decree of the councillors. From Quintus Refrius Theagenes, his father.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "danube",
+     "west"
+    ],
+    "years": [
+     10,
+     210
+    ]
+   },
+   "aeneas": {
+    "letters": "OLO",
+    "region": "italy",
+    "regionProb": 0.917,
+    "province": "Etruria",
+    "provinceProb": 0.873,
+    "year": 108,
+    "curve": "0 0 0 0 0 0 0 3 4 5 72 66 60 70 72 83 46 61 54 46 100 57 57 65 65 89 57 66 72 77 71 8 8 10 3 2 1 2 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD029892",
+   "tm": 179253,
+   "title": "Zenon's widow",
+   "kind": "Epitaph",
+   "object": "statue base",
+   "material": "sandstone",
+   "lines": [
+    "D M",
+    "ZENON",
+    "TARASI",
+    "MILES N",
+    "GERM VIX AN",
+    "XXXIII IVLIA",
+    "MARITO PIEN",
+    "TISSIMO"
+   ],
+   "blank": {
+    "line": 6,
+    "start": 1,
+    "length": 3
+   },
+   "bank": [
+    "X",
+    "R",
+    "I",
+    "F",
+    "M",
+    "T",
+    "H",
+    "A"
+   ],
+   "region": "danube",
+   "province": "Dacia",
+   "findspot": [
+    "Apulum",
+    "Alba Iulia"
+   ],
+   "date": [
+    131,
+    230
+   ],
+   "reading": "checked with photo",
+   "gloss": "To the spirits of the departed. Zenon, son of Tarasis, a soldier in the unit of the Germaniciani, lived 33 years. From Julia, to her most devoted husband.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "north",
+     "italy"
+    ],
+    "years": [
+     42,
+     242
+    ]
+   },
+   "aeneas": {
+    "letters": "ARI",
+    "region": "danube",
+    "regionProb": 0.973,
+    "province": "Dacia",
+    "provinceProb": 0.954,
+    "year": 211,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 4 4 6 8 28 44 69 83 87 100 98 88 83 55 60 35 31 2 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD002241",
+   "tm": 265853,
+   "title": "Nine years and three days",
+   "kind": "Epitaph",
+   "object": "plaque",
+   "material": "marble",
+   "lines": [
+    "D M",
+    "A SERGIO VERNAE",
+    "VIXIT ANNIS VIIII",
+    "DIEBVS III FECIT",
+    "ALVMNO BENE MERENTI",
+    "C HONORATIVS ISPHNOS"
+   ],
+   "blank": {
+    "line": 4,
+    "start": 14,
+    "length": 3
+   },
+   "bank": [
+    "I",
+    "N",
+    "X",
+    "F",
+    "E",
+    "P",
+    "R",
+    "Q"
+   ],
+   "region": "italy",
+   "province": "Roma",
+   "findspot": [
+    "Rome",
+    "Rome"
+   ],
+   "date": [
+    171,
+    230
+   ],
+   "reading": "checked with photo",
+   "gloss": "To the spirits of the departed. For Aulus Sergius Verna, who lived 9 years and 3 days. Gaius Honoratius Isphnos made this for his well-deserving foster child.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "west",
+     "north"
+    ],
+    "years": [
+     153,
+     353
+    ]
+   },
+   "aeneas": {
+    "letters": "REN",
+    "region": "italy",
+    "regionProb": 0.945,
+    "province": "Roma",
+    "provinceProb": 0.914,
+    "year": 170,
+    "curve": "0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 6 10 17 17 18 88 82 84 83 75 95 76 86 84 85 100 33 29 32 27 26 18 18 17 20 16 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD027577",
+   "tm": 210543,
+   "title": "The unconquered god",
+   "kind": "Religious dedication",
+   "object": "piece of a building",
+   "material": "sandstone",
+   "lines": [
+    "IN H D D D I M MATTO GNA",
+    "TI VOTVM SOLVIT L L M"
+   ],
+   "blank": {
+    "line": 1,
+    "start": 10,
+    "length": 3
+   },
+   "bank": [
+    "I",
+    "D",
+    "F",
+    "V",
+    "O",
+    "C",
+    "L",
+    "P"
+   ],
+   "region": "north",
+   "province": "Germania superior",
+   "findspot": [
+    "near Argentorate",
+    "Strasbourg"
+   ],
+   "date": [
+    171,
+    230
+   ],
+   "reading": "checked with photo",
+   "gloss": "In honour of the imperial family. To the unconquered god Mithras. Matto, son of Gnatus, fulfilled his vow willingly, gladly and deservedly.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "south",
+     "danube"
+    ],
+    "years": [
+     151,
+     351
+    ]
+   },
+   "aeneas": {
+    "letters": "OLV",
+    "region": "north",
+    "regionProb": 0.967,
+    "province": "Germania superior",
+    "provinceProb": 0.963,
+    "year": 207,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2 3 3 8 10 32 39 69 69 66 76 100 91 97 48 42 4 5 3 2 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD051171",
+   "tm": 201893,
+   "title": "Planned ahead",
+   "kind": "Epitaph",
+   "object": "upright slab",
+   "material": null,
+   "lines": [
+    "D M S",
+    "IVL HILARVS",
+    "SE VIVO SIBI",
+    "ET IVLIAE MON",
+    "NICAE VXORI",
+    "KARISSIMAE",
+    "POSVIT",
+    "CIRILIO",
+    "V A LV MENSIBVS VII",
+    "DIEBVS VIII"
+   ],
+   "blank": {
+    "line": 4,
+    "start": 7,
+    "length": 3
+   },
+   "bank": [
+    "D",
+    "A",
+    "O",
+    "R",
+    "G",
+    "X",
+    "B",
+    "I"
+   ],
+   "region": "south",
+   "province": "Africa Proconsularis",
+   "findspot": [
+    "Theveste",
+    "Tibissa"
+   ],
+   "date": [
+    101,
+    200
+   ],
+   "reading": "provisional",
+   "gloss": "Sacred to the spirits of the departed. Julius Hilarus set this up in his own lifetime for himself and for his dearest wife, Julia Monnica. Cirilio lived 55 years, 7 months and 8 days.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "danube",
+     "west"
+    ],
+    "years": [
+     54,
+     254
+    ]
+   },
+   "aeneas": {
+    "letters": "XOR",
+    "region": "south",
+    "regionProb": 0.914,
+    "province": "Numidia",
+    "provinceProb": 0.673,
+    "year": 220,
+    "curve": "0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 7 6 6 4 6 7 17 24 37 81 41 100 90 23 27 37 14 11 8 8 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  },
+  {
+   "hd": "HD005611",
+   "tm": 207473,
+   "title": "From one Verdulia to another",
+   "kind": "Epitaph",
+   "object": "urn",
+   "material": null,
+   "lines": [
+    "D M",
+    "VERDVLIAE CVPITAE",
+    "VERDVLIA VICTORI",
+    "A ALVMNA PATRONAE BE",
+    "NE MERENTI POSVIT"
+   ],
+   "blank": {
+    "line": 3,
+    "start": 10,
+    "length": 3
+   },
+   "bank": [
+    "T",
+    "A",
+    "H",
+    "I",
+    "C",
+    "B",
+    "R",
+    "F"
+   ],
+   "region": "west",
+   "province": "Alpes Maritimae",
+   "findspot": [
+    "Cemenelum",
+    "Nice"
+   ],
+   "date": [
+    101,
+    150
+   ],
+   "reading": "checked with photo",
+   "gloss": "To the spirits of the departed. For Verdulia Cupita. Verdulia Victoria, her foster child, set this up for her well-deserving patron.",
+   "glossReviewed": false,
+   "hint": {
+    "regions": [
+     "danube",
+     "italy"
+    ],
+    "years": [
+     -29,
+     171
+    ]
+   },
+   "aeneas": {
+    "letters": "ATR",
+    "region": "west",
+    "regionProb": 0.726,
+    "province": "Hispania citerior",
+    "provinceProb": 0.688,
+    "year": 164,
+    "curve": "0 0 0 0 0 0 0 0 0 0 1 1 1 2 2 6 7 14 15 14 87 84 90 76 68 83 84 94 100 97 95 24 23 24 17 16 11 8 10 9 7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"
+   }
+  }
+ ]
+}
