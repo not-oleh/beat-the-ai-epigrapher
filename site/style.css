@@ -41,7 +41,8 @@ h2:focus, .hint-used:focus { outline: none; }
 .slot { display: inline-grid; place-items: center; min-width: 1.25em; height: 1.4em; padding: 0; line-height: 1; font: inherit; color: var(--ink);
   background: #f6f8f6; border: 2px solid var(--ink); border-radius: 2px; }
 .slot:disabled { background: transparent; border-style: dashed; }
-.slot.shown { color: var(--minium); background: #f6f8f6; border-color: var(--minium); }
+.slot.shown.right { background: #cfe3d4; border-color: #3f6b4e; }
+.slot.shown.missed { color: var(--minium); border: 2px dashed var(--minium); }
 .caption, .small { color: var(--soft); font-size: 1rem; }
 .caption { margin-top: .5rem; }
 
@@ -87,6 +88,11 @@ button.slot { min-width: 2.75rem; height: 2.75rem; }
 .swatch.pick { background: #dc8a7f; }
 .swatch.truth { background: #8fb09a; outline: 1px solid var(--ink); }
 .next { display: grid; gap: .3rem; }
+p.next { display: block; }
+.archive { display: grid; gap: .5rem; }
+.days { display: flex; flex-wrap: wrap; gap: .4rem; }
+.days a { display: grid; place-items: center; min-width: 2.75rem; height: 2.75rem; background: var(--stone-lit); border: 1px solid var(--stone-edge); border-radius: 3px; text-decoration: none; }
+.days a:hover { background: #fff; }
 .choices { display: flex; flex-wrap: wrap; gap: .5rem; }
 .choice { min-height: 2.75rem; padding: .3rem .9rem; background: transparent; border: 2px solid var(--stone-edge); border-radius: 3px; }
 .choice[aria-pressed=true] { border-color: var(--minium); color: var(--minium); font-weight: 700; }
@@ -112,6 +118,8 @@ tbody th { color: var(--soft); }
 .share .small:empty { display: none; }
 .about { display: grid; gap: .7rem; }
 .about h2 { font: 400 1.5rem/1.2 Marcellus, serif; }
+.about h3 { font-size: 1.125rem; margin-bottom: -.6rem; }
+.about p { max-width: 60ch; }
 .gloss { font-size: 1.25rem; max-width: 52ch; }
 .flag { color: var(--ochre); }
 

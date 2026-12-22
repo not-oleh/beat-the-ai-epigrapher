@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { answerOf, toCount, YEAR_MIN, YEAR_MAX } from '../site/score.js';
+import { answerOf, scoreAll, toCount, YEAR_MIN, YEAR_MAX } from '../site/score.js';
 
 const read = f => JSON.parse(fs.readFileSync(new URL('../' + f, import.meta.url)));
 const { puzzles, regions } = read('site/puzzles.json'), map = read('site/map.json');
@@ -13,6 +13,10 @@ test('30 distinct puzzles, 6 per region, never the same region two days running'
   assert.equal(new Set(puzzles.map(p => p.hd)).size, 30);
   for (const r of Object.keys(regions)) assert.equal(puzzles.filter(p => p.region === r).length, 6, r);
   puzzles.forEach((p, i) => assert.notEqual(p.region, puzzles[(i + 1) % 30].region, p.hd));
+});
+test('days when Aeneas is perfect, and so unbeatable, never fall back to back', () => {
+  const perfect = puzzles.map(p => scoreAll(p, p.aeneas).total === 300);
+  perfect.forEach((x, i) => assert.ok(!(x && perfect[(i + 1) % 30]), `days ${i + 1} and ${i + 2}`));
 });
 for (const p of puzzles) test(`${p.hd} ${p.title}`, () => {
   const e = read(`data/edh_cache/${p.hd}.json`).find(x => x.id === p.hd), raw = read(`data/aeneas_raw/${p.hd}.json`);
@@ -38,10 +42,10 @@ for (const p of puzzles) test(`${p.hd} ${p.title}`, () => {
   assert.ok([199, 200].includes(toCount(p.hint.years[1]) - toCount(p.hint.years[0])));
   for (const y of [...p.date, ...p.hint.years, p.aeneas.year]) assert.notEqual(y, 0, 'there is no year 0');
   assert.ok(regions[p.region] && regions[p.aeneas.region] && map.points[p.province] && map.points[p.aeneas.province]);
-  assert.ok(p.gloss.length > 20);
+  assert.ok(p.gloss.length > 20 && p.clue.length > 20);
   // The draft label comes off only for the exact wording a reader ticked.
   const section = review.find(s => s.split('\n')[0].endsWith(`(${p.hd})`));
-  assert.ok(section.includes(`- Draft gloss: ${p.gloss}\n`));
+  assert.ok(section.includes(`- Draft gloss: ${p.gloss}\n- Draft clue: ${p.clue}\n`));
   assert.equal(p.glossReviewed, /^- \[x\]/im.test(section));
   // The drawn curve is the raw prediction for 100 BC to AD 500, scaled to its peak.
   const shown = raw.attribute.year_scores.slice(70, 130), peak = Math.max(...shown);

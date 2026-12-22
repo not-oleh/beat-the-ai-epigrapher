@@ -14,13 +14,17 @@ const LANDMARKS = [[-146, 'Rome destroys Carthage and Corinth (146 BC)'], [-44, 
 const landmark = y => 'Last big event: ' + LANDMARKS.findLast(([a]) => a <= y)[1];
 
 const NOTES = [
-  ['D M', 'Dis Manibus', 'To the spirits of the departed. Opens a gravestone. Common from the late first century on.'],
+  ['D M', 'Dis Manibus', 'To the spirits of the departed. Opens a gravestone. Common from the late first century on; written out in full, often earlier.'],
   ['VIXIT ANNIS', '', 'Lived … years. The age follows in Roman numerals.'],
   ['BENE MERENTI', '', 'To one who well deserved it. Said of the dead by family and friends.'],
   ['H S E', 'hic situs est', 'Lies here. Often an early stone, or one from Spain or Africa.'],
   ['S T T L', 'sit tibi terra levis', 'May the earth rest lightly on you. A favourite in Spain.'],
   ['V S L M', 'votum solvit libens merito', 'Fulfilled the vow willingly and deservedly. A promise to a god, kept.'],
   ['I O M', 'Iovi Optimo Maximo', 'To Jupiter, Best and Greatest. A soldiers\' favourite along the frontiers.'],
+  ['IN H D D', 'in honorem domus divinae', 'In honour of the imperial family. Mostly the Rhine provinces, about AD 150 to 250.'],
+  ['DEPOSITVS', '', 'Laid to rest. Christian, mostly from the fourth century on.'],
+  ['AVG LIB', 'Augusti libertus', 'Freed slave of the emperor. Often in Rome.'],
+  ['CLAVDIVS, VLPIVS, AELIVS, AVRELIVS', '', 'Emperors\' family names, taken by people they freed or made citizens. Claudius from AD 41, Ulpius from 98, Aelius from 117, Aurelius from 161 and everywhere after 212.'],
   ['F C', 'faciendum curavit', 'Had this made.'],
   ['LEG, COH, ALA', '', 'Legion, cohort, cavalry regiment. Think of where the army was stationed.'],
 ];
@@ -43,8 +47,9 @@ let data, map, p, day, number, preview, st;
 let finishedAt = 0;
 const answer = () => S.answerOf(p);
 
-const fresh = () => ({ round: 1, slots: Array(p.blank.length).fill(null), region: null, year: 200, moved: false, hint: null });
+const fresh = () => ({ round: 1, slots: Array(p.blank.length).fill(null), region: null, year: 200, hint: null });
 
+const local = /^(localhost|127\.|\[::1\])/.test(location.host);
 const today = () => Math.max(0, S.dayIndex(START, new Date()));
 const stale = () => !preview && today() > day;
 
@@ -65,7 +70,7 @@ function gapWord() {
 function stone() {
   const reveal = st.round === 4, ans = answer();
   const longest = Math.max(...p.lines.map(l => l.length));
-  const slot = i => h('span', { class: `slot ${reveal ? 'shown' : ''}` }, reveal ? ans[i] : p.bank[st.slots[i]] ?? '');
+  const slot = i => h('span', { class: `slot ${!reveal ? '' : p.bank[st.slots[i]] === ans[i] ? 'shown right' : 'shown missed'}` }, reveal ? ans[i] : p.bank[st.slots[i]] ?? '');
   const lines = p.lines.map((line, li) => {
     let col = 0;
     return h('p', { class: 'line' }, line.split(' ').map((word, wi) => {
@@ -147,11 +152,11 @@ function roundDate() {
   st.year = Math.min(hi, Math.max(lo, st.year));
   const out = h('output', { class: 'year', for: 'year' }, S.fmtYear(st.year));
   const ctx = h('p', { class: 'landmark' }, landmark(st.year));
-  const go = h('button', { class: 'main', type: 'button', disabled: !st.moved, onclick: () => advance(4) }, st.moved ? 'Lock in date' : 'Move the slider to pick a year');
+  const go = h('button', { class: 'main', type: 'button', onclick: () => advance(4) }, `Lock in ${S.fmtYear(st.year)}`);
   const set = y => {
-    st.year = Math.min(hi, Math.max(lo, y)); st.moved = true;
+    st.year = Math.min(hi, Math.max(lo, y));
     slider.value = S.toCount(st.year); out.textContent = S.fmtYear(st.year); ctx.textContent = landmark(st.year);
-    slider.setAttribute('aria-valuetext', S.fmtYear(st.year)); go.disabled = false; go.textContent = 'Lock in date'; persist();
+    slider.setAttribute('aria-valuetext', S.fmtYear(st.year)); go.textContent = `Lock in ${S.fmtYear(st.year)}`; persist();
   };
   const step = n => set(S.fromCount(S.toCount(st.year) + n));
   const slider = h('input', { type: 'range', id: 'year', min: S.toCount(lo), max: S.toCount(hi), step: 1, value: S.toCount(st.year), 'aria-label': 'Year', 'aria-valuetext': S.fmtYear(st.year), oninput: e => set(S.fromCount(+e.target.value)) });
@@ -188,8 +193,9 @@ function found() {
 
 const about = () => h('section', { class: 'about' },
   h('h2', {}, p.title), h('p', { class: 'gloss' }, p.gloss),
-  !p.glossReviewed && h('p', { class: 'flag' }, 'Draft translation, not yet checked by a Latin reader.'),
-  h('p', {}, found() + '. ', h('a', { href: `https://edh.ub.uni-heidelberg.de/edh/inschrift/${p.hd}` }, `Full record ${p.hd}`), '.'));
+  h('h3', {}, 'How you could tell'), h('p', {}, p.clue),
+  !p.glossReviewed && h('p', { class: 'flag' }, 'The translation and this note are drafts, not yet checked by a Latin reader.'),
+  h('p', {}, found() + '. ', h('a', { href: `https://edh.ub.uni-heidelberg.de/edh/inschrift/${p.hd}` }, `Full record ${p.hd}`), ', with a photo where the database has one.'));
 
 function scores() {
   const guess = { letters: st.slots.map(i => p.bank[i]).join(''), region: st.region, year: st.year };
@@ -204,17 +210,25 @@ function standing() {
     stale() && h('button', { class: 'main', type: 'button', onclick: newDay }, "Play today's inscription"));
 }
 
+// Past days only, so nobody meets tomorrow's stone by accident.
+function archive() {
+  const past = Array.from({ length: Math.min(today(), data.puzzles.length) }, (_, i) => i + 1).filter(n => !preview || n !== number);
+  return past.length > 0 && h('nav', { class: 'archive', 'aria-label': 'Earlier inscriptions' },
+    h('p', {}, 'Play an earlier inscription, for practice:'),
+    h('p', { class: 'days' }, past.reverse().map(n => h('a', { href: `?puzzle=${n}`, 'aria-label': `Inscription ${n}` }, n))));
+}
+
 function result() {
   const { guess, you, ai } = scores();
   const a = p.aeneas, ans = answer(), word = l => gapWord().join(l);
   const off = x => x.off ? `, ${x.off} ${x.off === 1 ? 'year' : 'years'} out` : ', in range';
-  const url = /^https?:$/.test(location.protocol) && !/^(localhost|127\.|\[::1\])/.test(location.host) ? location.origin + location.pathname : '';
+  const url = /^https?:$/.test(location.protocol) && !local ? location.origin + location.pathname : '';
   const text = S.shareText(number, you, ai, !!st.hint, url);
   const row = (name, truth, mine, theirs, k) => h('tr', {}, h('th', { scope: 'row' }, name, h('span', { class: 'truth-cell' }, truth)),
     h('td', {}, h('b', {}, you[k].points), h('span', {}, mine)), h('td', {}, h('b', {}, ai[k].points), h('span', {}, theirs)));
   const status = h('p', { class: 'small', role: 'status' });
   return h('section', { class: 'panel result' },
-    h('h2', { tabindex: -1 }, you.total > ai.total ? `You beat Aeneas, ${you.total} to ${ai.total}` : you.total < ai.total ? `Aeneas wins, ${ai.total} to ${you.total}` : `A draw at ${you.total}`),
+    h('h2', { tabindex: -1 }, you.total > ai.total ? `You beat Aeneas, ${you.total} to ${ai.total}` : you.total < ai.total ? `Aeneas wins, ${ai.total} to ${you.total}` : you.total === 300 ? 'Perfect 300: you matched the machine' : `A draw at ${you.total}`),
     h('table', {}, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Answer'), h('th', { scope: 'col', class: 'you' }, 'You'), h('th', { scope: 'col', class: 'ai' }, 'Aeneas'))),
       h('tbody', {},
         row('Letters', word(ans), word(guess.letters), word(a.letters), 'letters'),
@@ -229,7 +243,8 @@ function result() {
       ['swatch truth', st.region === p.region ? 'correct region (yours)' : 'correct region'],
       ['dot real', 'findspot province'], ['dot ai', "Aeneas's best province"],
     ].filter(Boolean).map(([c, name]) => h('span', {}, h('i', { class: c }), name))),
-    !preview && standing(),
+    preview ? h('p', { class: 'next' }, "Practice games don't count towards your streak or record. ", h('a', { href: './' }, "Back to today's inscription"), '.') : standing(),
+    archive(),
     !store.persistent && h('p', { class: 'small' }, "Your browser is blocking storage, so your streak and record won't be remembered."));
 }
 
@@ -291,8 +306,8 @@ addEventListener('keydown', e => {
 });
 
 function render(focus) {
-  $('#meta').textContent = preview ? `Preview of puzzle ${number}` : `No. ${number}  ·  Streak ${S.liveStreak(store.load().streak, day)}`;
-  const intro = st.round === 1 && h('p', { class: 'intro' }, 'One real Roman inscription a day. Fill the gap, place it, date it, then see whether you beat Aeneas, Google DeepMind\'s model for reading Latin inscriptions. You need no Latin.');
+  $('#meta').textContent = preview ? `Practice  ·  No. ${number}` : `No. ${number}${number > data.puzzles.length ? ` (encore of No. ${(number - 1) % data.puzzles.length + 1})` : ''}  ·  Streak ${S.liveStreak(store.load().streak, day)}`;
+  const intro = st.round === 1 && !store.load().streak && h('p', { class: 'intro' }, 'One real Roman inscription a day. Fill the gap, place it, date it, then see whether you beat Aeneas, Google DeepMind\'s model for reading Latin inscriptions. You need no Latin.');
   game.replaceChildren(...[intro, stone(), [, roundLetters, roundPlace, roundDate, result][st.round](), st.round < 4 ? notes() : about()].filter(Boolean));
   if (focus) {
     const el = game.querySelector(focus);
@@ -311,8 +326,9 @@ async function start(focus) {
     return;
   }
   const n = +new URLSearchParams(location.search).get('puzzle');
-  preview = Number.isInteger(n) && n >= 1 && n <= data.puzzles.length;
   day = today();
+  // On a local copy every puzzle can be previewed, for proofreading.
+  preview = Number.isInteger(n) && n >= 1 && n <= (local ? data.puzzles.length : Math.min(day, data.puzzles.length));
   number = preview ? n : day + 1;
   p = data.puzzles[(number - 1) % data.puzzles.length];
   const saved = store.load().play;
